@@ -30,3 +30,10 @@
 #   Итого в 1 раз
 
 # Решение
+# n = int(input())
+# product = 1
+
+# for _ in range(n):
+#     product *= int(input())
+
+# print(f"Итого в {product} раз")
