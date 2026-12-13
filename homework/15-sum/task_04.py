@@ -34,3 +34,10 @@
 #   Пятёрок: 0
 
 # Решение
+# n = int(input())
+# checks = []
+
+# for _ in range(n):
+#     checks.append(int(input()) == 5)
+
+# print(f"Пятёрок: {sum(checks)}")
