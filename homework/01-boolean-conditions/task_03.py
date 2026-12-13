@@ -50,3 +50,8 @@
 #     Можно на аттракцион: False
 
 # Решение
+# height = int(input("Рост, см: "))
+# age = int(input("Возраст: "))
+# adult = input("Сопровождение взрослого (да/нет): ")
+# allowed = height >= 120 and (age >= 10 or adult == "да")
+# print("Можно на аттракцион:", allowed)
