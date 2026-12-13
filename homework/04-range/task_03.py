@@ -32,3 +32,8 @@
 #   [10, 20, 30]
 
 # Решение
+# tart = int(input())
+# end = int(input())
+# step = int(input())
+
+# print(list(range(start, end, step)))
