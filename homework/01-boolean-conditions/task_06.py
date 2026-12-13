@@ -42,8 +42,8 @@
 #     Подходит: True
 
 # Решение: исправьте программу ниже
-age = int(input("Возраст: "))
-answer = input("Опыт работы есть (да/нет): ")
-has_experience = answer = "да"
-fits = age >= 18 and <= 65 and has_experience
-print("Подходит:" fits)
+# age = int(input("Возраст: "))
+# answer = input("Опыт работы есть (да/нет): ")
+# has_experience = answer = "да"
+# fits = age >= 18 and <= 65 and has_experience
+# print("Подходит:" fits)
