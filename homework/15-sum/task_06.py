@@ -47,3 +47,13 @@
 #   Доставок нет
 
 # Решение
+# n = int(input())
+
+# if n == 0:
+#     print("Доставок нет")
+# else:
+#     late = 0
+#     for _ in range(n):
+#         if int(input()) > 0:
+#             late += 1
+#     print(f"Просрочено: {late / n * 100:.2f}%")
