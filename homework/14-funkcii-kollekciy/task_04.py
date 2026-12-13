@@ -32,3 +32,14 @@
 #   Жары не было
 
 # Решение
+# n = int(input())
+# checks = []
+
+# for _ in range(n):
+#     temp = int(input())
+#     checks.append(temp > 30)
+
+# if any(checks):
+#     print("Жара была")
+# else:
+#     print("Жары не было")
