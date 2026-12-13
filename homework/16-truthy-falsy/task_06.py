@@ -33,3 +33,11 @@
 #   Закончилось позиций: 0
 
 # Решение
+# n = int(input())
+# count = 0
+
+# for _ in range(n):
+#     if not int(input()):
+#         count += 1
+
+# print(f"Закончилось позиций: {count}")
