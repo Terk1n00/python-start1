@@ -28,7 +28,7 @@
 #     False
 
 # Решение
-bottles = int(input())
+# bottles = int(input())
 # if bottles % 6 == 0 and bottles % 4 == 0:
 #     print("True")
 # else:
