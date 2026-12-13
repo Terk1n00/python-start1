@@ -49,3 +49,13 @@
 #     Допущен: False
 
 # Решение
+# attendance = int(input())
+# labs = int(input())
+# debt = int(input())
+# check_attendance = attendance >= 75
+# check_labs = labs >= 8
+# check_debt = debt == 0
+# print("Посещаемость:", check_attendance)
+# print("Лабораторные:", check_labs)
+# print("Нет долга:", check_debt)
+# print("Допущен:", check_attendance and check_labs and check_debt)
