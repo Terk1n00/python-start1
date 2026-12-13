@@ -28,3 +28,11 @@
 #   Заполнено: 0
 
 # Решение
+# n = int(input())
+# count = 0
+
+# for _ in range(n):
+#     if input():
+#         count += 1
+
+# print(f"Заполнено: {count}")
