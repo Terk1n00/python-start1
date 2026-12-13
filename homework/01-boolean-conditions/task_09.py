@@ -41,3 +41,9 @@
 #     True
 
 # Решение
+# price1 = int(input())
+# price2 = int(input())
+# if (price1 > 1000 and price2 <= 1000) or (price1 <= 1000 and price2 > 1000):
+#     print("True")
+# else:
+#     print("False")
