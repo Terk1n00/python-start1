@@ -29,3 +29,12 @@
 #   [101, 102, 103, 999]
 
 # Решение
+# boxes = [101, 102, 103]
+# n = int(input())
+
+# new_boxes = []
+# for _ in range(n):
+#     new_boxes.append(int(input()))
+
+# boxes.extend(new_boxes)
+# print(boxes)
