@@ -49,3 +49,11 @@
 #     False
 
 # Решение
+# c1 = input()
+# c2 = input()
+# c3 = input()
+# count = 0
+# if c1 == "да": count += 1
+# if c2 == "да": count += 1
+# if c3 == "да": count += 1
+# print("True" if count == 1 else "False")
