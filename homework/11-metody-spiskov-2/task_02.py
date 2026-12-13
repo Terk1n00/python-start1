@@ -26,3 +26,13 @@
 #   []
 
 # Решение
+# n = int(input())
+# tickets = []
+
+# for _ in range(n):
+#     tickets.append(input())
+
+# called = tickets.pop(0)
+
+# print(f"Вызван: {called}")
+# print(tickets)
