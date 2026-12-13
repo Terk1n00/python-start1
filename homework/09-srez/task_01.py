@@ -26,3 +26,10 @@
 #   29.02.2024
 
 # Решение
+# date = input()
+
+# year = date[:4]
+# month = date[4:6]
+# day = date[6:]
+
+# print(f"{day}.{month}.{year}")
