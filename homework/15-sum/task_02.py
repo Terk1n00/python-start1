@@ -31,3 +31,13 @@
 #   Чеков нет
 
 # Решение
+# n = int(input())
+# checks = []
+
+# for _ in range(n):
+#     checks.append(float(input()))
+
+# if n == 0:
+#     print("Чеков нет")
+# else:
+#     print(f"Средний чек: {sum(checks) / n:.2f}")
