@@ -39,3 +39,17 @@
 #   Всего: 1
 
 # Решение
+# n1 = int(input())
+# first = []
+# for _ in range(n1):
+#     first.append(int(input()))
+
+# n2 = int(input())
+# second = []
+# for _ in range(n2):
+#     second.append(int(input()))
+
+# first.extend(second)
+
+# print(first)
+# print(f"Всего: {len(first)}")
