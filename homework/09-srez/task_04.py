@@ -26,3 +26,9 @@
 #   Призёры: XYZ
 
 # Решение
+# results = input()
+
+# first_three = slice(3)
+# prize_winners = results[first_three]
+
+# print(f"Призёры: {prize_winners}")
