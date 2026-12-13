@@ -28,3 +28,11 @@
 #     Слов: 0
 
 # Решение
+# phrase = input("Фраза: ")
+
+# if phrase:
+#     words = phrase.count(" ") + 1
+# else:
+#     words = 0
+
+# print(f"Слов: {words}")
