@@ -46,3 +46,21 @@
 #     Средний балл: 4.50
 
 # Решение
+# total_sum = 0
+# count = 0
+
+# while True:
+#     grade = int(input("Оценка (0 — конец): "))
+    
+#     if grade == 0:
+#         break
+        
+#     total_sum += grade
+#     count += 1
+
+# if count == 0:
+#     print("Оценок нет")
+# else:
+#     average = total_sum / count
+#     # :.2f означает "вывести число с двумя знаками после запятой"
+#     print(f"Средний балл: {average:.2f}")
