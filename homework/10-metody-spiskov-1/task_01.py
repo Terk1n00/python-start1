@@ -32,3 +32,13 @@
 #   Товаров: 1
 
 # Решение
+# items = []
+
+# while True:
+#     item = input()
+#     if item == "хватит":
+#         break
+#     items.append(item)
+
+# print(items)
+# print(f"Товаров: {len(items)}")
