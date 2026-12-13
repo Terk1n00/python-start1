@@ -28,3 +28,12 @@
 #   Позиция: 1
 
 # Решение
+# n = int(input())
+# items = []
+
+# for _ in range(n):
+#     items.append(input())
+
+# target = input()
+
+# print(f"Позиция: {items.index(target) + 1}")
