@@ -60,3 +60,22 @@
 #     Ошибка ввода
 
 # Решение
+# on_time = input("Сдана в срок (да/нет): ")
+# points = int(input("Баллы: "))
+
+# if points < 0 or points > 10:
+#     print("Ошибка ввода")
+# elif on_time == "да":
+#     if points >= 9:
+#         print("Оценка: 5")
+#     elif points >= 7:
+#         print("Оценка: 4")
+#     elif points >= 5:
+#         print("Оценка: 3")
+#     else:
+#         print("Работа не зачтена")
+# else:
+#     if points >= 5:
+#         print("Оценка: 3")
+#     else:
+#         print("Работа не зачтена")
